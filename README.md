@@ -2,14 +2,14 @@
 
 A Python tool that finds the prime factorization of positive integers!
 
-## ✨ Features
+##  Features
 
 - **Prime Detection**: Efficiently determines if a number is prime using trial division
 - **Prime Generation**: Generates all prime numbers up to a specified limit  
 - **Prime Factorization**: Decomposes any positive integer into its prime factors
 - **Interactive CLI**: User-friendly command-line interface with input validation
 
-## 🚀 Usage
+##  Usage
 
 ```bash
 python prime_factorization.py
@@ -28,11 +28,11 @@ Enter a positive integer, enter 0 to quit: 0
 Exiting...
 ```
 
-## 💡 How It Works
+##  How It Works
 
 Uses trial division up to √n for prime checking and generates primes efficiently for factorization.
 
-## 📚 Learning Project
+##  Learning Project
 
 Built while learning Python, focusing on:
 - Mathematical algorithms and optimization
@@ -40,7 +40,7 @@ Built while learning Python, focusing on:
 - User input validation and error handling
 - Efficient algorithm design
 
-## 📄 License
+##  License
 
-Free to use, modify, and share! 🎉
+Free to use, modify, and share! 
 
